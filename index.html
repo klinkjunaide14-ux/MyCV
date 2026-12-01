@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My CV</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #eef1f5; color: #1d2b3a; line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 2rem auto; display: grid; grid-template-columns: 280px 1fr; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,.1); }
+    aside { background: #13324f; color: #fff; padding: 2rem 1.5rem; }
+    aside .avatar { width: 120px; height: 120px; border-radius: 50%; background: #c0994f; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; font-weight: 700; margin: 0 auto 1rem; }
+    aside h1 { text-align: center; font-size: 1.5rem; margin: 0; }
+    aside .role { text-align: center; color: #c9d6e3; margin: .25rem 0 1.5rem; }
+    aside h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; color: #c0994f; border-bottom: 1px solid #2f5174; padding-bottom: .3rem; }
+    aside ul { list-style: none; padding: 0; margin: 0 0 1.5rem; }
+    aside li { margin-bottom: .4rem; word-break: break-word; }
+    aside a { color: #fff; }
+    .skills li { display: inline-block; background: #2f5174; padding: .2rem .6rem; border-radius: 4px; margin: 0 .3rem .4rem 0; font-size: .9rem; }
+    main { padding: 2rem 2.5rem; }
+    main h2 { color: #13324f; border-bottom: 2px solid #c0994f; padding-bottom: .3rem; }
+    .item { margin-bottom: 1.2rem; }
+    .item h3 { margin: 0; font-size: 1.05rem; }
+    .item .meta { color: #667; font-size: .9rem; }
+    @media (max-width: 760px) { .wrap { grid-template-columns: 1fr; margin: 0; border-radius: 0; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <aside>
+      <div class="avatar">YN</div>
+      <h1>Your Name</h1>
+      <p class="role">Aspiring Software Engineer</p>
+
+      <h2>Contact</h2>
+      <ul>
+        <li>Phone: +00 000 000 0000</li>
+        <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></li>
+        <li><a href="https://github.com/klinkjunaide14-ux">GitHub</a></li>
+      </ul>
+
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Python</li>
+        <li>Django</li>
+        <li>Django REST Framework</li>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>SQL / MariaDB</li>
+        <li>Git &amp; GitHub</li>
+        <li>Unit testing</li>
+        <li>Problem solving</li>
+        <li>Teamwork</li>
+      </ul>
+    </aside>
+
+    <main>
+      <h2>About me</h2>
+      <p>[Who are you? Replace this with one paragraph introducing yourself.]</p>
+      <p>[What experience do you have, and what are you passionate about? Software engineering bootcamp graduate who enjoys building clean, well-tested back-end applications.]</p>
+      <p>[What are your goals? e.g. To join a development team where I can grow as a full-stack engineer and contribute to meaningful products.]</p>
+
+      <h2>Education</h2>
+      <div class="item">
+        <h3>Software Engineering Bootcamp — HyperionDev</h3>
+        <p class="meta">[Year] – [Year]</p>
+        <p>Python, OOP, data structures, databases, Django, REST APIs, Git workflows, Docker and deployment. Capstone: a News Application built with Django and DRF.</p>
+      </div>
+      <div class="item">
+        <h3>[School / Qualification]</h3>
+        <p class="meta">[Year] – [Year]</p>
+        <p>[Short description.]</p>
+      </div>
+
+      <h2>Work experience</h2>
+      <div class="item">
+        <h3>[Job title] — [Company]</h3>
+        <p class="meta">[Start] – [End]</p>
+        <p>[What you did and what you achieved.]</p>
+      </div>
+
+      <h2>Projects</h2>
+      <div class="item">
+        <h3>News Application (Django, DRF)</h3>
+        <p>Role-based news platform with readers, journalists, editors and publishers, REST API, signals and automated tests.</p>
+      </div>
+      <div class="item">
+        <h3>Task Manager</h3>
+        <p>Python command-line task manager with user login, task assignment and reports.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
